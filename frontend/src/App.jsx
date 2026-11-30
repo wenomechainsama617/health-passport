@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import './App.css'
-
+import FhirExportButton from './FhirExportButton'
 
 function App() {
   // 目前選取的分頁 (預設為 'home')
@@ -63,7 +63,7 @@ function App() {
                 </div>
               </div>
             </section>
-
+            <FhirExportButton userId={1} />
             {/* 常用服務 */}
             <section className="section-group">
               <h2 className="section-title">專屬功能</h2>
