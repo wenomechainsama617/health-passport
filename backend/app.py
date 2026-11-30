@@ -12,7 +12,7 @@ DB_CONFIG = {
     "port": "5432",
     "database": "univital_db",
     "user": "postgres",
-    "password": "your_password"
+    "password": "andy0112"
 }
 
 def get_fallback_data(user_id: int):
